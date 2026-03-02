@@ -1,0 +1,91 @@
+.digital-bg {
+  fill: #18181b;
+}
+.dark .digital-bg {
+  fill: #fff;
+}
+.digital-text {
+  fill: #222;
+}
+.dark .digital-text {
+  fill: #fff;
+}
+
+.digital-timer-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* margin: 32px 0 24px 0; */
+  min-height: 65vh;
+}
+
+.digital-timer-bg {
+  --background: var(--ion-color-medium);
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dark .digital-timer-bg {
+  --background: var(--ion-color-dark);
+}
+
+.digital-timer-text {
+  font-family: "Matrix", monospace;
+  font-size: 8em;
+  --color: var(--ion-color-dark);
+  letter-spacing: 0.1em;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin: auto;
+  display: block;
+  text-align: center;
+}
+.dark .digital-timer-text {
+  --color: var(--ion-color-light);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.32);
+  width: 75vw;
+  height: 65vh;
+  margin: auto;
+  display: block;
+}
+
+.timer-bg {
+  fill: none;
+  stroke: #e0e7ef;
+  stroke-width: 12;
+}
+.dark .timer-bg {
+  stroke: #33374a;
+}
+
+.timer-bar {
+  fill: none;
+  stroke: #6366f1;
+  stroke-width: 12;
+  stroke-linecap: round;
+  transition:
+    stroke-dashoffset 0.5s linear,
+    stroke 0.5s linear;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}
+
+.timer-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.timer-setter {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.timer-setter ion-input {
+  width: 80px;
+  --background: #f1f5f9;
+  --padding-start: 8px;
+  --padding-end: 8px;
+  --border-radius: 8px;
+}

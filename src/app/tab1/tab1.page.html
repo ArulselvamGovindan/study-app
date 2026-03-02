@@ -1,0 +1,232 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title> Calculator </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-grid>
+    <ion-row>
+      <ion-col size="12" class="ion-no-padding">
+        <div class="calculator-display">
+          <div class="calc-input" [ngStyle]="{ 'font-size': inputFontSize }">
+            {{ inputDisplay }}
+          </div>
+          <div class="calc-answer" [ngStyle]="{ 'font-size': answerFontSize }">
+            {{ answerDisplay }}
+          </div>
+        </div>
+      </ion-col>
+    </ion-row>
+    <ion-row>
+      <ion-col size="12" class="ion-no-padding">
+        <div class="calculator-buttons">
+          <ion-grid fixed>
+            <!-- iPhone Calculator Layout -->
+            <ion-row>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('DEL')"
+                  >DEL</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="danger"
+                  (click)="onButtonClick('C')"
+                  >CLR</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('%')"
+                  >%</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="warning"
+                  (click)="onButtonClick('/')"
+                  >÷</ion-button
+                >
+              </ion-col>
+            </ion-row>
+            <ion-row>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('7')"
+                  >7</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('8')"
+                  >8</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('9')"
+                  >9</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="warning"
+                  (click)="onButtonClick('*')"
+                  >×</ion-button
+                >
+              </ion-col>
+            </ion-row>
+            <ion-row>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('4')"
+                  >4</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('5')"
+                  >5</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('6')"
+                  >6</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="warning"
+                  (click)="onButtonClick('-')"
+                  >-</ion-button
+                >
+              </ion-col>
+            </ion-row>
+            <ion-row>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('1')"
+                  >1</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('2')"
+                  >2</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('3')"
+                  >3</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="warning"
+                  (click)="onButtonClick('+')"
+                  >+</ion-button
+                >
+              </ion-col>
+            </ion-row>
+            <ion-row>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('+/-')"
+                  >±</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('0')"
+                  >0</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('.')"
+                  >.</ion-button
+                >
+              </ion-col>
+              <ion-col size="3">
+                <ion-button
+                  expand="block"
+                  fill="solid"
+                  color="primary"
+                  (click)="onButtonClick('=')"
+                  >=</ion-button
+                >
+              </ion-col>
+            </ion-row>
+            <!-- <ion-row>
+              <ion-col size="12">
+                <ion-button
+                  expand="block"
+                  fill="outline"
+                  color="medium"
+                  (click)="onButtonClick('DEL')"
+                  >DEL</ion-button
+                >
+              </ion-col>
+            </ion-row> -->
+          </ion-grid>
+        </div>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>

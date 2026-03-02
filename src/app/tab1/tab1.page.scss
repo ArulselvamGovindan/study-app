@@ -1,0 +1,83 @@
+.calculator-content {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ef 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "google-sans", Arial, sans-serif;
+}
+
+.calculator-container {
+  width: 100vw;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 0 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100vh;
+  font-family: "google-sans", Arial, sans-serif;
+}
+
+.calculator-card {
+  border-radius: 24px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  background: #fff;
+  width: 100%;
+  font-family: "google-sans", Arial, sans-serif;
+}
+
+.calculator-display {
+  margin: 0.5rem;
+  min-height: 30vh;
+  text-align: right;
+  --color: var(--ion-color-dark);
+  --background: var(--ion-color-medium);
+  letter-spacing: 1px;
+  word-break: break-all;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  font-family: "google-sans", Arial, sans-serif;
+}
+
+.calc-input {
+  --color: var(--ion-color-primary);
+  font-family: "google-sans", Arial, sans-serif;
+  font-weight: 500;
+  min-height: 3rem;
+  transition: font-size 0.2s;
+  word-break: break-all;
+}
+.calc-answer {
+  --color: var(--ion-color-dark);
+  font-family: "google-sans", Arial, sans-serif;
+  font-weight: bold;
+  min-height: 3.5rem;
+  transition: font-size 0.2s;
+  word-break: break-all;
+}
+
+.dark .calculator-display {
+  --background: var(--ion-color-dark);
+  --color: var(--ion-color-light);
+}
+
+.dark .calc-answer {
+  color: var(--ion-color-light);
+}
+
+.dark .calc-input {
+  color: var(--ion-color-light);
+}
+
+.calculator-buttons ion-button {
+  font-size: 1.5rem;
+  margin: 8px 0;
+  --border-radius: 16px;
+  height: 56px;
+  font-family: "google-sans", Arial, sans-serif;
+  font-weight: 900;
+}
